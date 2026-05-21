@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- LOADER -->
+
+<div class="loader" id="loader">
+
+  <div class="spinner"></div>
+
+  <h2>HobbyHub</h2>
+
+</div>
+
+  <nav class="navbar">
+
+    <div class="logo">HobbyHub</div>
+    <div class="burger" id="burger">
+
+       ☰
+
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Главная</a></li>
+    </ul>
+    <button id="themeBtn">
+  🌙
+</button>
+
+  </nav>
+
+  <section class="categories">
+
+    <h2 id="categoryTitle">Категория</h2>
+
+    <!-- FORM -->
+
+    <div class="form-box">
+        <input type="text"
+id="avatar"
+placeholder="Ссылка на фото">
+
+      <input type="text" id="name" placeholder="Имя">
+
+      <input type="number" id="age" placeholder="Возраст">
+
+      <input type="text" id="university" placeholder="Университет">
+
+      <input type="text" id="experience" placeholder="Сколько занимаешься">
+
+      <textarea id="about" placeholder="О себе"></textarea>
+
+      <button id="saveBtn">Сохранить анкету</button>
+
+    </div>
+    <div class="search-box">
+
+  <input
+  type="text"
+  id="searchInput"
+  placeholder="Поиск пользователей">
+
+</div>
+
+    <!-- USERS -->
+
+    <div class="users-list" id="usersList">
+
+    </div>
+
+  </section>
+
+<script src="js/app.js"></script>
+</body>
+</html>

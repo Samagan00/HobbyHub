@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Panel</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- LOADER -->
+
+<div class="loader" id="loader">
+
+  <div class="spinner"></div>
+
+  <h2>HobbyHub</h2>
+
+</div>
+
+<nav class="navbar">
+
+  <div class="logo">HobbyHub Admin</div>
+  <div class="burger" id="burger">
+
+       ☰
+
+    </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Главная</a></li>
+  </ul>
+  <button id="themeBtn">
+  🌙
+</button>
+
+</nav>
+
+<section class="categories">
+
+  <h2>Админ Панель</h2>
+
+  <!-- STATS -->
+
+  <div class="stats">
+
+    <div class="stat-card">
+
+      <h3 id="usersCount">0</h3>
+
+      <p>Пользователей</p>
+
+    </div>
+
+    <div class="stat-card">
+
+      <h3 id="formsCount">0</h3>
+
+      <p>Анкет</p>
+
+    </div>
+
+  </div>
+
+  <!-- USERS -->
+
+  <div class="users-list"
+  id="adminUsers">
+
+  </div>
+
+  <button
+  class="delete-btn"
+  id="clearChatBtn">
+
+  Очистить чат
+
+  </button>
+
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
